@@ -25,7 +25,7 @@ resources/
 └── pets/
 ```
 
-当前包含四款阅读预设、咕嘎和蓝色大肥鱼，以及 TTS 和主题资源，同时提供目录工具、回归测试和 GitHub Actions。HTTP TTS 接口模板仅供开发参考，不在资源中心上架。云端执行记录见 [Actions](https://github.com/joestar817/legado-resources/actions)。
+当前包含五款阅读预设、咕嘎和蓝色大肥鱼，以及 TTS 和主题资源，同时提供目录工具、回归测试和 GitHub Actions。HTTP TTS 接口模板仅供开发参考，不在资源中心上架。云端执行记录见 [Actions](https://github.com/joestar817/legado-resources/actions)。
 
 ## 目录
 
@@ -44,7 +44,7 @@ resources/
 
 资源与示例：
 
-- [敦煌绮笺](resources/read-presets/dunhuang-letter/preset.resource.json)、[江湖驿书](resources/read-presets/jianghu-letter/preset.resource.json)、[星河秘笺](resources/read-presets/starry-letter/preset.resource.json)和[鲸喜来信](resources/read-presets/whale-letter/preset.resource.json)均包含背景、字体及阅读样式。
+- [敦煌绮笺](resources/read-presets/dunhuang-letter/preset.resource.json)、[江湖驿书](resources/read-presets/jianghu-letter/preset.resource.json)、[星河秘笺](resources/read-presets/starry-letter/preset.resource.json)、[鲸喜来信](resources/read-presets/whale-letter/preset.resource.json)和[雾海以西](resources/read-presets/mist-sea/preset.resource.json)均包含背景、字体及阅读样式。
 - [微软翻译](resources/tts/bundled/microsoft_translator.resource.json)、[Next Edge TTS](resources/tts/bundled/next_edge_proxy.resource.json)：在线朗读脚本；后者通过 LibreTTS 第三方中转。
 - [微软中文离线语音](resources/tts/microsoft-offline/bundle.resource.json)：云希、晓晓两位发音人，需要 Android 8.0 及以上的 ARM64 运行环境。资源中心下载后在朗读设置中选择；更新可直接覆盖，无需先删包。
 - [MiMo V2.5](resources/tts/bundled/mimo_v25_tts.resource.json)、[StepAudio 2.5](resources/tts/bundled/stepaudio_25_tts.resource.json)、[Mossland](resources/tts/bundled/mossland_tts.resource.json)：在线朗读脚本，使用前需要配置各自的 API Key。

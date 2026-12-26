@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "read.preset.mist_sea",
+  "name": "雾海以西",
+  "author": "阅读 NG",
+  "description": "帆船驶过群岛，鲸尾露出海面。日间是浅米色海图，夜间点亮船舱。正文用霞鹜文楷，章名用毛笔字。",
+  "license": "包内字体遵循 SIL OFL 1.1",
+  "versionName": "1.0.0",
+  "payload": {
+    "path": "resources/read-presets/mist-sea/preset.zip",
+    "format": "zip"
+  },
+  "previewSource": {
+    "thumbnail": "resources/read-presets/mist-sea/thumbnail.png",
+    "detail": "resources/read-presets/mist-sea/detail.png"
+  }
+}
