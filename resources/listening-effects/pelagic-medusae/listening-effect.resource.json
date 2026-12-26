@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "listening.pelagic.medusae",
+  "name": "海月浮灯",
+  "author": "阅读 NG",
+  "versionName": "1.1",
+  "description": "深海微光下，水母舒展触须，鱼群从珊瑚上方游过。",
+  "payload": {
+    "path": "resources/listening-effects/pelagic-medusae/pelagic.medusae-3-listening_effect.zip",
+    "format": "zip"
+  },
+  "requirements": {
+    "minAppVersionCode": 17866,
+    "capabilities": [
+      "listening.effect.1"
+    ]
+  },
+  "previewSource": {
+    "thumbnail": "resources/listening-effects/pelagic-medusae/thumbnail.png",
+    "detail": "resources/listening-effects/pelagic-medusae/detail.png"
+  }
+}
