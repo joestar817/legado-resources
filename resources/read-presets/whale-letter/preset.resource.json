@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "read.preset.whale_letter",
+  "name": "鲸喜来信",
+  "author": "阅读 NG",
+  "description": "鲸鱼娘的航空信笺，配悠哉手写体和细虚线。日间用暖色信纸，夜间点亮海边的灯塔。",
+  "license": "包内字体遵循 SIL OFL 1.1",
+  "versionName": "1.0.0",
+  "payload": {
+    "path": "resources/read-presets/whale-letter/preset.zip",
+    "format": "zip"
+  },
+  "previewSource": {
+    "thumbnail": "resources/read-presets/whale-letter/thumbnail.png",
+    "detail": "resources/read-presets/whale-letter/detail.png"
+  }
+}
