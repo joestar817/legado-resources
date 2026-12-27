@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "read.preset.yanbo_yili",
+  "name": "烟波一笠",
+  "author": "阅读 NG",
+  "description": "日间苍松远山，夜里孤舟渔火。朱雀仿宋排正文，钟齐志莽行书题章名，页码靠左。",
+  "license": "包内字体遵循 SIL OFL 1.1",
+  "versionName": "1.0.0",
+  "payload": {
+    "path": "resources/read-presets/yanbo-yili/preset.zip",
+    "format": "zip"
+  },
+  "previewSource": {
+    "thumbnail": "resources/read-presets/yanbo-yili/thumbnail.png",
+    "detail": "resources/read-presets/yanbo-yili/detail.png"
+  }
+}
