@@ -57,8 +57,9 @@ test('listening-effect packages belong to listening and only accept the standalo
     format: 'reading-ng-listening-effect', version: 2, lightBackgroundAsset: preview, darkBackgroundAsset: preview,
     theme: { id: 'effect.demo', publication: { versionCode: 1 }, effect: { targets: ['player'], apiVersion: 1, preview } },
   };
-  const writePack = value => fs.writeFile(path.join(root, payload),
-    zip({ 'manifest.json': JSON.stringify(value), 'classes.dex': 'dex\n035\0', [preview]: 'preview' }));
+  const writePack = (value, extras = 0) => fs.writeFile(path.join(root, payload),
+    zip({ 'manifest.json': JSON.stringify(value), 'classes.dex': 'dex\n035\0', [preview]: 'preview',
+      ...Object.fromEntries(Array.from({ length: extras }, (_, i) => [`assets/${i}.png`, 'x'])) }));
   const writeMeta = capabilities => fs.writeFile(path.join(root, 'resources/listening-effects/demo.resource.json'), JSON.stringify({
     schemaVersion: 1, id: 'listening.effect.demo', name: '示例', author: '测试',
     license: 'NOASSERTION', payload: { path: payload, format: 'zip' },
@@ -70,6 +71,10 @@ test('listening-effect packages belong to listening and only accept the standalo
   const result = await build();
   assert.equal(result.catalog.categories[0].purpose, 'listening');
   assert.equal(result.indexes[category.id].resources[0].id, 'listening.effect.demo');
+  await writePack(manifest, 512 - 3);
+  await build();
+  await writePack(manifest, 513 - 3);
+  await assert.rejects(build, /Listening effect: unsupported ZIP/);
   await writePack({ ...manifest, format: 'reading-ng-theme' });
   await assert.rejects(build, /standalone player package/);
   await writePack(manifest);

@@ -444,7 +444,7 @@ export async function buildCatalog({ root, sourceCommit, sourceTime, previousSta
       if (offline && (required?.capabilities?.length !== 1 || required.capabilities[0] !== OFFLINE_TTS_CAPABILITY)) {
         fail(`Offline TTS requires the ${OFFLINE_TTS_CAPABILITY} host capability`);
       }
-      if (pet?.apiVersion === 2 && !required?.capabilities?.includes('pet.api.2')) fail('Pet ZIP requires the pet.api.2 host capability');
+      if (pet?.schemaVersion === 2 && !required?.capabilities?.includes('pet.api.2')) fail('Pet ZIP requires the pet.api.2 host capability');
       if (category.type === 'widget_skin') {
         const expected = id === 'ng.home_skin.blue_fish'
           ? ['home.widget.skin.1', 'home.widget.skin.blue_fish.1']

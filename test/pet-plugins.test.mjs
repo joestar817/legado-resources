@@ -75,11 +75,31 @@ test('ZIP supports independent entry packages and zero artwork', async t => {
   assert.deepEqual(await readPetPlugin(file), petV2);
 });
 
+test('pet ZIP counts every entry and supports the existing API 2–4 manifests', async t => {
+  const root = await scratch(t);
+  const file = path.join(root, 'orb.zip');
+  const frames = count => [['assets/frames/', ''], ...Array.from({ length: count - 3 }, (_, i) => [`assets/frames/${i}.png`, 'x'])];
+  for (const [count, apiVersion] of [[512, 2], [513, 2], [514, 3], [4096, 4]]) {
+    await fs.writeFile(file, packV2({ apiVersion }, frames(count)));
+    assert.deepEqual(await readPetPlugin(file), { ...petV2, apiVersion });
+  }
+  await fs.writeFile(file, packV2({}, frames(4097)));
+  await assert.rejects(readPetPlugin(file), /4097.*4096/);
+  for (const name of ['assets/../escape', 'assets/frames/0.png']) {
+    await fs.writeFile(file, packV2({}, [...frames(512), [name, 'x']]));
+    await assert.rejects(readPetPlugin(file), /unsafe or duplicate entry/);
+  }
+  const legacy = path.join(root, 'old.ngpet');
+  await fs.writeFile(legacy, pack({}, frames(513)));
+  await assert.rejects(readPetPlugin(legacy), /unsupported ZIP/);
+});
+
 for (const [name, bytes, error] of [
   ['legacy bytes renamed to ZIP', pack(), /manifest does not match/],
   ['two competing manifests', packV2({}, [['assets/pet-plugin.json', '{}']]), /manifest does not match/],
   ['wrong extension kind', packV2({ kind: 'theme' }), /kind/],
-  ['unknown API', packV2({ apiVersion: 3 }), /API/],
+  ['unknown API', packV2({ apiVersion: 5 }), /API/],
+  ['legacy API in ZIP', packV2({ apiVersion: 1 }), /API/],
   ['unknown schema', packV2({ schemaVersion: 3 }), /schema/],
   ['reserved button ID', packV2({ id: 'button' }), /reserved/],
   ['reserved none ID', packV2({ id: 'none' }), /reserved/],
@@ -118,6 +138,9 @@ test('migration keeps v1 identity and dates and advertises v2 host compatibility
   await fs.writeFile(path.join(folder, 'one.zip'), packV2({ id: 'gugugaga', versionCode: 2 }));
   await saveMetadata();
   const current = { root, sourceCommit: 'b'.repeat(40), sourceTime: '2026-11-05T00:01:00Z', previousState: old.state };
+  await assert.rejects(buildCatalog(current), /requires the pet.api.2 host capability/);
+  await fs.writeFile(path.join(folder, 'one.zip'), packV2({ id: 'gugugaga', versionCode: 2, apiVersion: 4 },
+    Array.from({ length: 4094 }, (_, i) => [`assets/${i}.png`, 'x'])));
   await assert.rejects(buildCatalog(current), /requires the pet.api.2 host capability/);
   metadata.requirements = { capabilities: ['pet.api.2'] };
   await saveMetadata();

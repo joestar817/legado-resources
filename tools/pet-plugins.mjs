@@ -2,11 +2,14 @@ import { promises as fs } from 'node:fs';
 import { extname } from 'node:path';
 import { inflateRawSync } from 'node:zlib';
 
+const DEFAULT_MAX_ENTRIES = 512;
+const PET_ZIP_MAX_ENTRIES = 4096;
+
 const safePath = name => name && !name.includes('\\') && !/[\x00-\x1f:]/.test(name) && name.split('/').every(p => p && p !== '.' && p !== '..');
 function need(value, message) { if (!value) throw new Error(`Pet plugin: ${message}`); }
 
 /** Inspect the archive in memory without loading DEX or extracting files. */
-export async function readCompiledArchive(filename, requireEntry = need) {
+export async function readCompiledArchive(filename, requireEntry = need, maxEntries = DEFAULT_MAX_ENTRIES) {
   const need = requireEntry;
   const stat = await fs.stat(filename);
   need(stat.size > 0 && stat.size <= 64 * 1024 * 1024, 'package size invalid');
@@ -15,7 +18,10 @@ export async function readCompiledArchive(filename, requireEntry = need) {
   while (end >= Math.max(0, zip.length - 65557) && zip.readUInt32LE(end) !== 0x06054b50) end--;
   need(end >= 0 && zip.readUInt32LE(end) === 0x06054b50 && end + 22 + zip.readUInt16LE(end + 20) === zip.length, 'invalid ZIP trailer');
   const count = zip.readUInt16LE(end + 10);
-  need(count > 0 && count <= 512 && zip.readUInt16LE(end + 4) === 0 && zip.readUInt16LE(end + 6) === 0, 'unsupported ZIP');
+  need(count > 0 && zip.readUInt16LE(end + 4) === 0 && zip.readUInt16LE(end + 6) === 0, 'unsupported ZIP');
+  need(count <= maxEntries, maxEntries === DEFAULT_MAX_ENTRIES
+    ? 'unsupported ZIP'
+    : `ZIP has ${count} entries including directories, maximum is ${maxEntries}`);
   let offset = zip.readUInt32LE(end + 16);
   const centralEnd = offset + zip.readUInt32LE(end + 12);
   need(centralEnd <= end, 'invalid ZIP directory');
@@ -54,17 +60,18 @@ export async function readCompiledArchive(filename, requireEntry = need) {
 
 /** Read only metadata; never evaluate plugin code or extract paths from the archive. */
 export async function readPetPlugin(filename) {
-  const { entries, data } = await readCompiledArchive(filename);
   const format = extname(filename).toLowerCase();
   need(format === '.ngpet' || format === '.zip', 'unsupported package extension');
   const legacy = format === '.ngpet';
+  const { entries, data } = await readCompiledArchive(filename, need, legacy ? DEFAULT_MAX_ENTRIES : PET_ZIP_MAX_ENTRIES);
   const currentPath = 'assets/plugin.json';
   const legacyPath = 'assets/pet-plugin.json';
   need(!entries.has(legacy ? currentPath : legacyPath), 'manifest does not match package format');
   const manifest = JSON.parse(data(legacy ? legacyPath : currentPath, 16384));
   need(manifest && typeof manifest === 'object' && !Array.isArray(manifest), 'invalid manifest');
-  const api = legacy ? 1 : 2;
-  need(manifest.schemaVersion === api && manifest.apiVersion === api, 'unsupported schema or API');
+  need(legacy
+    ? manifest.schemaVersion === 1 && manifest.apiVersion === 1
+    : manifest.schemaVersion === 2 && [2, 3, 4].includes(manifest.apiVersion), 'unsupported schema or API');
   if (!legacy) {
     need(manifest.kind === 'pet', 'invalid extension kind');
     need(!['none', 'button'].includes(manifest.id), 'reserved plugin ID');

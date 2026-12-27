@@ -82,6 +82,8 @@ NG 应先固定一个 `catalog` 提交，从该提交读取根目录、分类索
 
 索引中的资源类型为 `pet`，载荷格式为 `zip`。发布时静态检查 DEX、`assets/plugin.json`、接口版本、插件与资源身份及编译版本号。`requirements.capabilities` 必须包含 `pet.api.2`，客户端在下载前同时检查格式和能力。主题 ZIP 与宠物 ZIP 通过目录类型和包内协议区分。
 
+宠物 ZIP 使用清单版本 2，支持接口 2、3、4。每包最多 4096 个 ZIP 条目，目录也计入。包体和解压后的单项上限均为 64 MiB，解压后总量上限为 128 MiB。超过 512 条或使用新接口的宠物可通过 `requirements.minAppVersionCode` 标明最低兼容版本。旧版 `.ngpet` 和听书动效仍各限 512 条。
+
 首次收录的两只宠物使用 `.ngpet`、`assets/pet-plugin.json` 和接口 v1。旧历史记录继续沿用原 `pluginId` 和首次收录时间，升级到 ZIP 后产生新的安装版本。独立 validate 在没有台账时检查编译版本的合法性，正式发布使用上一份台账验证确切的下一修订号。
 
 ## 字体预览

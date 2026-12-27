@@ -53,9 +53,11 @@
 
 ## 宠物插件
 
-作者可下载[宠物开发 SDK 2.0.0](sdk/pet/2.0.0/pet-sdk-2.0.0.zip)，解压后按包内说明从独立工程构建自己的宠物。SDK 归档与用户安装的角色包分别发布，资源中心“宠物”列表只收录角色包。
+作者可下载[宠物开发 SDK 4.0.0](sdk/pet/4.0.0/pet-sdk-4.0.0.zip)，解压后按包内说明从独立工程构建自己的宠物。SDK 归档与用户安装的角色包分别发布，资源中心“宠物”列表只收录角色包。
 
-提交独立 SDK 生成的标准 ZIP 和同目录的资源说明。ZIP 根含 `classes.dex`，`assets/plugin.json` 声明 `schemaVersion: 2`、`apiVersion: 2`、`kind: "pet"`、稳定的 `id`、`name`、`entryClass` 和 `versionCode`。素材由作者按需放入包内。`none` 和 `button` 是宿主保留 ID。
+提交独立 SDK 生成的标准 ZIP 和同目录的资源说明。ZIP 根含 `classes.dex`，`assets/plugin.json` 声明 `schemaVersion: 2`、`kind: "pet"`、`apiVersion`（2、3 或 4）、稳定的 `id`、`name`、`entryClass` 和 `versionCode`。素材由作者按需放入包内。`none` 和 `button` 是宿主保留 ID。
+
+最终 ZIP 最多 4096 个条目，包括目录、代码、清单和图片。包体和单个条目解压后各不超过 64 MiB，解压后总量不超过 128 MiB。符合条件的已有 ZIP 可直接使用。超过 512 条或使用较新接口时，请在资源说明的 `requirements.minAppVersionCode` 中填写支持该包的最低阅读 NG 版本号，以免旧客户端误下载。
 
 资源说明沿用目录协议 v1。填写 `payload.format: "zip"`、`payload.pluginId` 和 `requirements.capabilities: ["pet.api.2"]`。例如可参考[大肥鱼资源说明](resources/pets/blue_fish.resource.json)。首次上架时插件修订号取 1，更新内容时加 1。目录已有下载指纹时，同一资源的插件 ID 与首次发布时间应保持一致。正式发布和 PR 检查会用历史台账核对升级版本。
 
