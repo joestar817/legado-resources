@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "6aa5c2d8ea92b7040a90c4e183e1f62b2f4410f0",
+  "sourceCommit": "8f192247ff63c2d74df633adcdf973bf309d8a61",
   "purposes": [
     {
       "id": "reading",
@@ -26,8 +26,8 @@
       "type": "read_preset",
       "purpose": "reading",
       "index": "resources/read-presets/index.json",
-      "count": 3,
-      "indexSha256": "10989d3f9669711494b3fa9333e8406ac7b3aa409acca3d7b58c9a0dd1ecc114"
+      "count": 7,
+      "indexSha256": "b532020dadb63a2f0c80cbcd66c015344f8f8709f8ca492507a3b65ea4026c02"
     },
     {
       "id": "themes",
@@ -53,8 +53,8 @@
       "type": "tts",
       "purpose": "listening",
       "index": "resources/tts/index.json",
-      "count": 6,
-      "indexSha256": "d083e193ccff207d554df445b6afb9fb9252ec5ab9602beaf63b71d0301f37e6"
+      "count": 7,
+      "indexSha256": "30fc69be32a2d827d280adf13c07d3ea9f3c4ed8f69fd7a4da39183a7c63e285"
     },
     {
       "id": "listening-effects",
@@ -62,8 +62,8 @@
       "type": "listening_effect",
       "purpose": "listening",
       "index": "resources/listening-effects/index.json",
-      "count": 3,
-      "indexSha256": "cbc723390dfd91b93261d92418728b02faf3fe1681aa2a5129247dce99bf0d5c"
+      "count": 8,
+      "indexSha256": "470e356ed3b8f1576e7ace49e3d27939f95711a7f5255a4c2198c73dfa6646fe"
     },
     {
       "id": "pets",

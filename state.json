@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "6aa5c2d8ea92b7040a90c4e183e1f62b2f4410f0",
+  "sourceCommit": "8f192247ff63c2d74df633adcdf973bf309d8a61",
   "resources": {
     "background.example.warm-paper": {
       "type": "background",
@@ -65,6 +65,46 @@
       "active": true,
       "publishedAt": "2026-11-17T06:40:20.000Z",
       "updatedAt": "2026-11-17T06:40:20.000Z"
+    },
+    "listening.nocturnes.moonlight": {
+      "type": "listening_effect",
+      "versionCode": 1,
+      "fingerprint": "0b289dbdd3b314b5d8ad50dd753fb654755a4681726d775eb3645c5eba10d1ea",
+      "active": true,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z"
+    },
+    "listening.nocturnes.rail": {
+      "type": "listening_effect",
+      "versionCode": 1,
+      "fingerprint": "d4f9839c8aed06f16e37c52cac0ac7c1283762029cfda7483ae7640a5eaafb3a",
+      "active": true,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z"
+    },
+    "listening.nocturnes.rain": {
+      "type": "listening_effect",
+      "versionCode": 1,
+      "fingerprint": "41330eb539bb312b6855d688420c2837ceceb68b31a8d43c29fd3c272afcb92b",
+      "active": true,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z"
+    },
+    "listening.nocturnes.tide": {
+      "type": "listening_effect",
+      "versionCode": 1,
+      "fingerprint": "b879654d3106a6c3ffa9585bd79f0db341b631153752552be444b8e89caccf25",
+      "active": true,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z"
+    },
+    "listening.pelagic.medusae": {
+      "type": "listening_effect",
+      "versionCode": 1,
+      "fingerprint": "d2ba578f0ffb5348337071c0210da86d4e78f42ada659ddb2eccfd6fe171773d",
+      "active": true,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z"
     },
     "ng.home_skin.blue_fish": {
       "type": "widget_skin",
@@ -148,6 +188,14 @@
       "updatedAt": "2026-11-05T16:42:35.000Z",
       "pluginId": "gugugaga"
     },
+    "read.preset.changan_zhaomu": {
+      "type": "read_preset",
+      "versionCode": 1,
+      "fingerprint": "33b55a8443a832c3116ffdc69e02155778b213da79528b3b2e681278c378cd61",
+      "active": true,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z"
+    },
     "read.preset.dunhuang_letter": {
       "type": "read_preset",
       "versionCode": 2,
@@ -164,6 +212,14 @@
       "publishedAt": "2026-11-14T09:03:36.000Z",
       "updatedAt": "2026-11-14T09:40:06.000Z"
     },
+    "read.preset.mist_sea": {
+      "type": "read_preset",
+      "versionCode": 1,
+      "fingerprint": "2b4bc069b62857146e35b468e7d7d5ba77ed4d8a1cf13a8519bc8bc35775a747",
+      "active": true,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z"
+    },
     "read.preset.starry_letter": {
       "type": "read_preset",
       "versionCode": 2,
@@ -171,6 +227,22 @@
       "active": true,
       "publishedAt": "2026-11-14T09:03:36.000Z",
       "updatedAt": "2026-11-14T09:40:06.000Z"
+    },
+    "read.preset.whale_letter": {
+      "type": "read_preset",
+      "versionCode": 1,
+      "fingerprint": "7795d0dc3135dd75260cb174c116db02c3fa985056325f0a6fa4d1b31d851f7c",
+      "active": true,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z"
+    },
+    "read.preset.yanbo_yili": {
+      "type": "read_preset",
+      "versionCode": 1,
+      "fingerprint": "8c1b68adda9e27a3a71709f8a970145af250731cd3b8a1d98f8109eef73e1f3e",
+      "active": true,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z"
     },
     "theme.example.warm-paper": {
       "type": "theme",
@@ -197,6 +269,15 @@
       "publishedAt": "2026-10-26T10:52:23.000Z",
       "updatedAt": "2026-10-26T10:52:23.000Z",
       "engineId": "ng_resource_example_http_template"
+    },
+    "tts.fish_audio": {
+      "type": "tts",
+      "versionCode": 1,
+      "fingerprint": "b5fb69d1916eafc71c1e9bf275ff350cb96872773b5b81ddfdf9c1374173998a",
+      "active": true,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z",
+      "engineId": "local_fish_userkey_all_v1"
     },
     "tts.microsoft-offline": {
       "type": "tts",

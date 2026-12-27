@@ -1,8 +1,41 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "6aa5c2d8ea92b7040a90c4e183e1f62b2f4410f0",
+  "sourceCommit": "8f192247ff63c2d74df633adcdf973bf309d8a61",
   "type": "read_preset",
   "resources": [
+    {
+      "id": "read.preset.changan_zhaomu",
+      "name": "长安朝暮",
+      "author": "阅读 NG",
+      "versionCode": 1,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z",
+      "payload": {
+        "path": "resources/read-presets/changan-zhaomu/preset.zip",
+        "format": "zip",
+        "size": 19875663,
+        "sha256": "00ee1204e3a3c1d009bb864fae9b6ba43c0c3374465eeff2c109f13e93a2c712"
+      },
+      "preview": {
+        "thumbnail": {
+          "path": "previews/e4a0453db382dbde00f89ec49fbc1f81aee9ed7db9beb16a5da029ae2b42f5a4.png",
+          "size": 76293,
+          "sha256": "e4a0453db382dbde00f89ec49fbc1f81aee9ed7db9beb16a5da029ae2b42f5a4",
+          "width": 256,
+          "height": 256
+        },
+        "detail": {
+          "path": "previews/5351a5d604ada0cd793f29294e3935f7785b7eb4727e8efae86a3284e887a7cc.png",
+          "size": 654005,
+          "sha256": "5351a5d604ada0cd793f29294e3935f7785b7eb4727e8efae86a3284e887a7cc",
+          "width": 768,
+          "height": 768
+        }
+      },
+      "license": "包内字体遵循 SIL OFL 1.1",
+      "description": "同一条长安街，清晨蒸笼冒着热气，入夜鱼灯照亮街市。正文用霞鹜文楷，章名用毛笔字，页码居中。",
+      "versionName": "1.0.0"
+    },
     {
       "id": "read.preset.dunhuang_letter",
       "name": "敦煌绮笺",
@@ -70,6 +103,39 @@
       "versionName": "1.0.1"
     },
     {
+      "id": "read.preset.mist_sea",
+      "name": "雾海以西",
+      "author": "阅读 NG",
+      "versionCode": 1,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z",
+      "payload": {
+        "path": "resources/read-presets/mist-sea/preset.zip",
+        "format": "zip",
+        "size": 21768646,
+        "sha256": "821a3363da237fdeb4a478a06837a572b07597b5572f37020a7e8ffd3627ef5c"
+      },
+      "preview": {
+        "thumbnail": {
+          "path": "previews/7f201f1ad049f6e1a97e87bc195dd3c9c8b1b37a496c570c8843678b4896d846.png",
+          "size": 119922,
+          "sha256": "7f201f1ad049f6e1a97e87bc195dd3c9c8b1b37a496c570c8843678b4896d846",
+          "width": 256,
+          "height": 256
+        },
+        "detail": {
+          "path": "previews/7297d402879d23697b47c321139fd62c5d31041033b9bd764546b7cf0851830e.png",
+          "size": 1024668,
+          "sha256": "7297d402879d23697b47c321139fd62c5d31041033b9bd764546b7cf0851830e",
+          "width": 768,
+          "height": 768
+        }
+      },
+      "license": "包内字体遵循 SIL OFL 1.1",
+      "description": "帆船驶过群岛，鲸尾露出海面。日间是浅米色海图，夜间点亮船舱。正文用霞鹜文楷，章名用毛笔字。",
+      "versionName": "1.0.0"
+    },
+    {
       "id": "read.preset.starry_letter",
       "name": "星河秘笺",
       "author": "阅读 NG",
@@ -101,6 +167,72 @@
       "license": "包内字体遵循 SIL OFL 1.1",
       "description": "阅读预设包，包含背景图、字体、排版和浮窗配色。",
       "versionName": "1.0.1"
+    },
+    {
+      "id": "read.preset.whale_letter",
+      "name": "鲸喜来信",
+      "author": "阅读 NG",
+      "versionCode": 1,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z",
+      "payload": {
+        "path": "resources/read-presets/whale-letter/preset.zip",
+        "format": "zip",
+        "size": 13337717,
+        "sha256": "2a4f974dcec2dc60cbea2fa62ffdb95fc362ca66a18bdcd8aaddfdfac8da32fd"
+      },
+      "preview": {
+        "thumbnail": {
+          "path": "previews/c6dd57bae40730450ecaa1a6446b18dc03aef31d5222a90146304ce61e14c0ce.png",
+          "size": 96011,
+          "sha256": "c6dd57bae40730450ecaa1a6446b18dc03aef31d5222a90146304ce61e14c0ce",
+          "width": 256,
+          "height": 256
+        },
+        "detail": {
+          "path": "previews/2520105f3bb7e8686c7fa70ea2621b8a07d2b09a4c3ec0366b2f9f04852a6bb3.png",
+          "size": 862551,
+          "sha256": "2520105f3bb7e8686c7fa70ea2621b8a07d2b09a4c3ec0366b2f9f04852a6bb3",
+          "width": 768,
+          "height": 768
+        }
+      },
+      "license": "包内字体遵循 SIL OFL 1.1",
+      "description": "鲸鱼娘的航空信笺，配悠哉手写体和细虚线。日间用暖色信纸，夜间点亮海边的灯塔。",
+      "versionName": "1.0.0"
+    },
+    {
+      "id": "read.preset.yanbo_yili",
+      "name": "烟波一笠",
+      "author": "阅读 NG",
+      "versionCode": 1,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z",
+      "payload": {
+        "path": "resources/read-presets/yanbo-yili/preset.zip",
+        "format": "zip",
+        "size": 12285182,
+        "sha256": "cc97e99e82b0d44ce4c320a711f80a0e759230a4a84323607f7fce6dfb2c283f"
+      },
+      "preview": {
+        "thumbnail": {
+          "path": "previews/50872e2289ebb59798dce6b8231e89fb3df6d18ef72f31dec65e563007cfc6d8.png",
+          "size": 58973,
+          "sha256": "50872e2289ebb59798dce6b8231e89fb3df6d18ef72f31dec65e563007cfc6d8",
+          "width": 256,
+          "height": 256
+        },
+        "detail": {
+          "path": "previews/2f54cab1eca1b875e830926a8fc4d5cb145efe278421835eb453e698feae4216.png",
+          "size": 569414,
+          "sha256": "2f54cab1eca1b875e830926a8fc4d5cb145efe278421835eb453e698feae4216",
+          "width": 768,
+          "height": 768
+        }
+      },
+      "license": "包内字体遵循 SIL OFL 1.1",
+      "description": "日间苍松远山，夜里孤舟渔火。朱雀仿宋排正文，钟齐志莽行书题章名，页码靠左。",
+      "versionName": "1.0.0"
     }
   ]
 }

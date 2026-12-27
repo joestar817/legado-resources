@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "6aa5c2d8ea92b7040a90c4e183e1f62b2f4410f0",
+  "sourceCommit": "8f192247ff63c2d74df633adcdf973bf309d8a61",
   "type": "listening_effect",
   "resources": [
     {
@@ -116,6 +116,198 @@
           "listening.effect.1"
         ]
       }
+    },
+    {
+      "id": "listening.nocturnes.moonlight",
+      "name": "月照云海",
+      "author": "阅读 NG",
+      "versionCode": 1,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z",
+      "payload": {
+        "path": "resources/listening-effects/nocturnes-moonlight/nocturnes.moonlight-4-listening_effect.zip",
+        "format": "zip",
+        "size": 3952506,
+        "sha256": "6fdb55780f721c2e9f8699592e3e9ae638fa673a363096fe9199c4a4cffab6b2"
+      },
+      "preview": {
+        "thumbnail": {
+          "path": "previews/ccc91c0751062aa901c02ed0da1882c78ca36062133ab4c8835dedec9fc4ed5e.png",
+          "size": 98201,
+          "sha256": "ccc91c0751062aa901c02ed0da1882c78ca36062133ab4c8835dedec9fc4ed5e",
+          "width": 256,
+          "height": 256
+        },
+        "detail": {
+          "path": "previews/1d755b1714e00056c43d9f0f182d489f2d4d3d6501dabcc0f6c5c11ac1df4f64.png",
+          "size": 771184,
+          "sha256": "1d755b1714e00056c43d9f0f182d489f2d4d3d6501dabcc0f6c5c11ac1df4f64",
+          "width": 768,
+          "height": 768
+        }
+      },
+      "description": "月光穿过流云，瀑布落入山间薄雾，崖边的小亭亮着一盏暖灯。",
+      "versionName": "1.2 HD",
+      "requirements": {
+        "minAppVersionCode": 17866,
+        "capabilities": [
+          "listening.effect.1"
+        ]
+      },
+      "changelog": "按屏幕实际分辨率绘制，提升画面细节和静态备用背景的清晰度。"
+    },
+    {
+      "id": "listening.nocturnes.rail",
+      "name": "极光夜车",
+      "author": "阅读 NG",
+      "versionCode": 1,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z",
+      "payload": {
+        "path": "resources/listening-effects/nocturnes-rail/nocturnes.rail-3-listening_effect.zip",
+        "format": "zip",
+        "size": 3776079,
+        "sha256": "8121d9cecc7e3e01dabd39c06a81c6c08329d182ff2de2a5564335dedd3132ae"
+      },
+      "preview": {
+        "thumbnail": {
+          "path": "previews/2da69b73add736d5880266446891e36457eb3c81808b9608f9306732f072070d.png",
+          "size": 111405,
+          "sha256": "2da69b73add736d5880266446891e36457eb3c81808b9608f9306732f072070d",
+          "width": 256,
+          "height": 256
+        },
+        "detail": {
+          "path": "previews/0db43d9e871cbc2755c796ede3021c9c63ec2832f580c432dc18782d3f0c1918.png",
+          "size": 909499,
+          "sha256": "0db43d9e871cbc2755c796ede3021c9c63ec2832f580c432dc18782d3f0c1918",
+          "width": 768,
+          "height": 768
+        }
+      },
+      "description": "极光在雪山上空舒展，一列亮着暖灯的夜车缓缓驶过石桥。",
+      "versionName": "1.1 HD",
+      "requirements": {
+        "minAppVersionCode": 17866,
+        "capabilities": [
+          "listening.effect.1"
+        ]
+      }
+    },
+    {
+      "id": "listening.nocturnes.rain",
+      "name": "银杏听雨",
+      "author": "阅读 NG",
+      "versionCode": 1,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z",
+      "payload": {
+        "path": "resources/listening-effects/nocturnes-rain/nocturnes.rain-3-listening_effect.zip",
+        "format": "zip",
+        "size": 4959307,
+        "sha256": "30f7f574291203cc788a77e1ea0aa55192553c6586eec8fed34ab60e2608cc8e"
+      },
+      "preview": {
+        "thumbnail": {
+          "path": "previews/163c117fe26d17ac43cd447fc366c8e937b55e44a7e76a1a9f1e600a8a4aead3.png",
+          "size": 121528,
+          "sha256": "163c117fe26d17ac43cd447fc366c8e937b55e44a7e76a1a9f1e600a8a4aead3",
+          "width": 256,
+          "height": 256
+        },
+        "detail": {
+          "path": "previews/38000811a709f6c36f19ea617129bf82c8af3f09efe4e80b4373192087fbb9ff.png",
+          "size": 1044916,
+          "sha256": "38000811a709f6c36f19ea617129bf82c8af3f09efe4e80b4373192087fbb9ff",
+          "width": 768,
+          "height": 768
+        }
+      },
+      "description": "细雨穿过银杏枝头，金叶飘过月洞门，在池面漾开一圈圈涟漪。",
+      "versionName": "1.1 HD",
+      "requirements": {
+        "minAppVersionCode": 17866,
+        "capabilities": [
+          "listening.effect.1"
+        ]
+      }
+    },
+    {
+      "id": "listening.nocturnes.tide",
+      "name": "星潮灯塔",
+      "author": "阅读 NG",
+      "versionCode": 1,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z",
+      "payload": {
+        "path": "resources/listening-effects/nocturnes-tide/nocturnes.tide-4-listening_effect.zip",
+        "format": "zip",
+        "size": 5882018,
+        "sha256": "6f09e71a7a6934230a41ce1aadcfafa14df124d7345a9bc4c0c63fccd6a2cdd8"
+      },
+      "preview": {
+        "thumbnail": {
+          "path": "previews/8b4e2520ba361cf498666cc5a537d6df5ebeef3958b31916598711079ae90654.png",
+          "size": 97890,
+          "sha256": "8b4e2520ba361cf498666cc5a537d6df5ebeef3958b31916598711079ae90654",
+          "width": 256,
+          "height": 256
+        },
+        "detail": {
+          "path": "previews/e111503f563c144c54e081ba2cc15e155e4c06f0752b38dd585c2ed90fd5ac51.png",
+          "size": 745338,
+          "sha256": "e111503f563c144c54e081ba2cc15e155e4c06f0752b38dd585c2ed90fd5ac51",
+          "width": 768,
+          "height": 768
+        }
+      },
+      "description": "星环悬在暮色里，灯塔扫过海面，金色的倒影随潮水起伏。",
+      "versionName": "1.2 HD",
+      "requirements": {
+        "minAppVersionCode": 17866,
+        "capabilities": [
+          "listening.effect.1"
+        ]
+      }
+    },
+    {
+      "id": "listening.pelagic.medusae",
+      "name": "海月浮灯",
+      "author": "阅读 NG",
+      "versionCode": 1,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z",
+      "payload": {
+        "path": "resources/listening-effects/pelagic-medusae/pelagic.medusae-4-listening_effect.zip",
+        "format": "zip",
+        "size": 3447338,
+        "sha256": "3285188443ee5bb67d24c5a6c9e5a08fcd58c886f227ae1e6c158f1323fbb5e1"
+      },
+      "preview": {
+        "thumbnail": {
+          "path": "previews/663909e819b47c4d8bcf879f9d1a554e74e05495a935a886502a21a50a10aa7f.png",
+          "size": 81707,
+          "sha256": "663909e819b47c4d8bcf879f9d1a554e74e05495a935a886502a21a50a10aa7f",
+          "width": 256,
+          "height": 256
+        },
+        "detail": {
+          "path": "previews/fa3c1851b3ddf9ee1f0c9d13241b297961179cdefd7d3a98f66068f25b9fb7f2.png",
+          "size": 714704,
+          "sha256": "fa3c1851b3ddf9ee1f0c9d13241b297961179cdefd7d3a98f66068f25b9fb7f2",
+          "width": 768,
+          "height": 768
+        }
+      },
+      "description": "深海微光下，水母舒展触须，鱼群从珊瑚上方游过。",
+      "versionName": "1.2 HD",
+      "requirements": {
+        "minAppVersionCode": 17866,
+        "capabilities": [
+          "listening.effect.1"
+        ]
+      },
+      "changelog": "按屏幕实际分辨率绘制，提升画面细节和静态备用背景的清晰度。"
     }
   ]
 }

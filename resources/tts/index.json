@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "6aa5c2d8ea92b7040a90c4e183e1f62b2f4410f0",
+  "sourceCommit": "8f192247ff63c2d74df633adcdf973bf309d8a61",
   "type": "tts",
   "resources": [
     {
@@ -22,6 +22,27 @@
       "tags": [
         "在线",
         "中文"
+      ]
+    },
+    {
+      "id": "tts.fish_audio",
+      "name": "Fish Audio",
+      "author": "阅读 NG",
+      "versionCode": 1,
+      "publishedAt": "2026-12-27T14:50:48.000Z",
+      "updatedAt": "2026-12-27T14:50:48.000Z",
+      "payload": {
+        "path": "resources/tts/bundled/fish_audio.js",
+        "format": "js",
+        "size": 180842,
+        "sha256": "75d4376dbf4ae3b9049fb445b1875a82d3677e80cc672c58b28f31037a8e2015",
+        "engineId": "local_fish_userkey_all_v1"
+      },
+      "description": "可离线浏览 638 个音色。在线合成需配置个人 Fish API Key，正文、音色编号和可选的演绎指令会发送至 Fish Audio。",
+      "versionName": "1.1.0",
+      "tags": [
+        "在线",
+        "需 API Key"
       ]
     },
     {
