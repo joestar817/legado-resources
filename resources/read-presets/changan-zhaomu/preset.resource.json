@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "read.preset.changan_zhaomu",
+  "name": "长安朝暮",
+  "author": "阅读 NG",
+  "description": "同一条长安街，清晨蒸笼冒着热气，入夜鱼灯照亮街市。正文用霞鹜文楷，章名用毛笔字，页码居中。",
+  "license": "包内字体遵循 SIL OFL 1.1",
+  "versionName": "1.0.0",
+  "payload": {
+    "path": "resources/read-presets/changan-zhaomu/preset.zip",
+    "format": "zip"
+  },
+  "previewSource": {
+    "thumbnail": "resources/read-presets/changan-zhaomu/thumbnail.png",
+    "detail": "resources/read-presets/changan-zhaomu/detail.png"
+  }
+}
