@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "tts.fish_audio",
+  "description": "可离线浏览 638 个音色。在线合成需配置个人 Fish API Key，正文、音色编号和可选的演绎指令会发送至 Fish Audio。",
+  "tags": [
+    "在线",
+    "需 API Key"
+  ],
+  "payload": {
+    "path": "resources/tts/bundled/fish_audio.js",
+    "format": "js"
+  }
+}
