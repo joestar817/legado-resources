@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "listening.nocturnes.rain",
+  "name": "银杏听雨",
+  "author": "阅读 NG",
+  "versionName": "1.1 HD",
+  "description": "细雨穿过银杏枝头，金叶飘过月洞门，在池面漾开一圈圈涟漪。",
+  "payload": {
+    "path": "resources/listening-effects/nocturnes-rain/nocturnes.rain-3-listening_effect.zip",
+    "format": "zip"
+  },
+  "requirements": {
+    "minAppVersionCode": 17866,
+    "capabilities": [
+      "listening.effect.1"
+    ]
+  },
+  "previewSource": {
+    "thumbnail": "resources/listening-effects/nocturnes-rain/thumbnail.png",
+    "detail": "resources/listening-effects/nocturnes-rain/detail.png"
+  }
+}
