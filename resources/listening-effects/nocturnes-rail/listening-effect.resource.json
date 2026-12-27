@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "listening.nocturnes.rail",
+  "name": "极光夜车",
+  "author": "阅读 NG",
+  "versionName": "1.1 HD",
+  "description": "极光在雪山上空舒展，一列亮着暖灯的夜车缓缓驶过石桥。",
+  "payload": {
+    "path": "resources/listening-effects/nocturnes-rail/nocturnes.rail-3-listening_effect.zip",
+    "format": "zip"
+  },
+  "requirements": {
+    "minAppVersionCode": 17866,
+    "capabilities": [
+      "listening.effect.1"
+    ]
+  },
+  "previewSource": {
+    "thumbnail": "resources/listening-effects/nocturnes-rail/thumbnail.png",
+    "detail": "resources/listening-effects/nocturnes-rail/detail.png"
+  }
+}

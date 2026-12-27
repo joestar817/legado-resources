@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "listening.nocturnes.tide",
+  "name": "星潮灯塔",
+  "author": "阅读 NG",
+  "versionName": "1.2 HD",
+  "description": "星环悬在暮色里，灯塔扫过海面，金色的倒影随潮水起伏。",
+  "payload": {
+    "path": "resources/listening-effects/nocturnes-tide/nocturnes.tide-4-listening_effect.zip",
+    "format": "zip"
+  },
+  "requirements": {
+    "minAppVersionCode": 17866,
+    "capabilities": [
+      "listening.effect.1"
+    ]
+  },
+  "previewSource": {
+    "thumbnail": "resources/listening-effects/nocturnes-tide/thumbnail.png",
+    "detail": "resources/listening-effects/nocturnes-tide/detail.png"
+  }
+}

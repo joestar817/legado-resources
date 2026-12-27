@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "listening.nocturnes.moonlight",
+  "name": "月照云海",
+  "author": "阅读 NG",
+  "versionName": "1.2 HD",
+  "description": "月光穿过流云，瀑布落入山间薄雾，崖边的小亭亮着一盏暖灯。",
+  "payload": {
+    "path": "resources/listening-effects/nocturnes-moonlight/nocturnes.moonlight-4-listening_effect.zip",
+    "format": "zip"
+  },
+  "requirements": {
+    "minAppVersionCode": 17866,
+    "capabilities": [
+      "listening.effect.1"
+    ]
+  },
+  "previewSource": {
+    "thumbnail": "resources/listening-effects/nocturnes-moonlight/thumbnail.png",
+    "detail": "resources/listening-effects/nocturnes-moonlight/detail.png"
+  },
+  "changelog": "按屏幕实际分辨率绘制，提升画面细节和静态备用背景的清晰度。"
+}
